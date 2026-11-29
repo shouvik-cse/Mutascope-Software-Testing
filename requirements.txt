@@ -1,0 +1,6 @@
+# The MutaScope framework itself uses only the Python standard library.
+# These are needed for the experiment/analysis scripts and the tests.
+numpy>=2.0
+scipy>=1.13
+matplotlib>=3.8
+pytest>=8.0

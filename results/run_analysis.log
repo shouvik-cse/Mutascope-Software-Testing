@@ -1,0 +1,22 @@
+[triangle] LOC=29 tests=894 stmts=24 decisions=9 mutants=188 (equiv=0, dup=0) killable=149 faults_detectable=6/6 time=0.3s execs=49363 sel_ok=25/25
+done triangle
+[dates] LOC=38 tests=1395 stmts=31 decisions=13 mutants=312 (equiv=0, dup=1) killable=305 faults_detectable=6/6 time=0.6s execs=90100 sel_ok=25/25
+done dates
+[roman] LOC=33 tests=686 stmts=24 decisions=7 mutants=56 (equiv=0, dup=1) killable=52 faults_detectable=4/5 time=84.3s execs=21203 sel_ok=25/25
+done roman
+[intervals] LOC=28 tests=997 stmts=22 decisions=7 mutants=83 (equiv=0, dup=0) killable=75 faults_detectable=5/5 time=0.2s execs=29562 sel_ok=25/25
+done intervals
+[bank] LOC=38 tests=883 stmts=31 decisions=12 mutants=180 (equiv=0, dup=0) killable=173 faults_detectable=6/6 time=4.0s execs=38185 sel_ok=25/25
+done bank
+[textproc] LOC=49 tests=1134 stmts=40 decisions=12 mutants=180 (equiv=0, dup=0) killable=172 faults_detectable=6/6 time=0.5s execs=32843 sel_ok=25/25
+done textproc
+[checksums] LOC=36 tests=716 stmts=31 decisions=11 mutants=201 (equiv=0, dup=0) killable=188 faults_detectable=4/5 time=0.3s execs=32838 sel_ok=25/25
+done checksums
+[searching] LOC=43 tests=1057 stmts=35 decisions=9 mutants=180 (equiv=0, dup=0) killable=173 faults_detectable=5/5 time=222.2s execs=40573 sel_ok=25/25
+done searching
+[stats] LOC=34 tests=963 stmts=27 decisions=8 mutants=157 (equiv=0, dup=0) killable=150 faults_detectable=5/5 time=0.3s execs=30311 sel_ok=25/25
+done stats
+[shipping] LOC=33 tests=573 stmts=29 decisions=13 mutants=252 (equiv=0, dup=0) killable=235 faults_detectable=6/6 time=0.3s execs=39594 sel_ok=25/25
+done shipping
+[numtheory] LOC=45 tests=1342 stmts=39 decisions=13 mutants=230 (equiv=0, dup=0) killable=213 faults_detectable=6/6 time=203.7s execs=50685 sel_ok=25/25
+done numtheory
