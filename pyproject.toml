@@ -1,0 +1,11 @@
+[project]
+name = "mutascope"
+version = "1.0.0"
+description = "From-scratch framework for code coverage, mutation testing and real-fault detection studies"
+readme = "README.md"
+requires-python = ">=3.10"
+license = { text = "MIT" }
+
+[tool.pytest.ini_options]
+pythonpath = ["."]
+testpaths = ["tests"]
