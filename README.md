@@ -1,5 +1,7 @@
 # MutaScope — coverage, mutation and real-fault detection, from scratch
 
+[![Tests](https://github.com/shouvik-cse/Mutascope-Software-Testing/actions/workflows/tests.yml/badge.svg)](https://github.com/shouvik-cse/Mutascope-Software-Testing/actions/workflows/tests.yml)
+
 MutaScope is a dependency-free Python framework (standard library; NumPy/SciPy/Matplotlib
 only for the analysis scripts) for test-adequacy research:
 
@@ -17,7 +19,7 @@ only for the analysis scripts) for test-adequacy research:
 
 ## Quick start
 ```bash
-python3 -m pytest -q tests                 # the tool's own unit tests
+pytest -q                                  # the tool's own unit tests
 python3 -m mutascope triangle              # coverage / mutation report for one subject
 ```
 
